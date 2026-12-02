@@ -1,0 +1,152 @@
+[
+    {
+        "question": "What is the data type of [1, 2, 3] in Python?",
+        "options": {
+            "A": "Tuple",
+            "B": "List",
+            "C": "Set",
+            "D": "Dictionary"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which keyword is used to define a function in Python?",
+        "options": {
+            "A": "function",
+            "B": "fun",
+            "C": "def",
+            "D": "define"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which symbol is used for comments in Python?",
+        "options": {
+            "A": "//",
+            "B": "#",
+            "C": "<!--",
+            "D": "**"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the output of print(2 ** 3)?",
+        "options": {
+            "A": "6",
+            "B": "8",
+            "C": "9",
+            "D": "5"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which data type stores True or False?",
+        "options": {
+            "A": "str",
+            "B": "int",
+            "C": "bool",
+            "D": "list"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which method adds an item to the end of a list?",
+        "options": {
+            "A": "add()",
+            "B": "append()",
+            "C": "insertEnd()",
+            "D": "push()"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which loop is commonly used to iterate over a sequence?",
+        "options": {
+            "A": "for",
+            "B": "switch",
+            "C": "do-while",
+            "D": "repeat"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the index of the first element in a Python list?",
+        "options": {
+            "A": "1",
+            "B": "-1",
+            "C": "0",
+            "D": "2"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which function gets input from the user?",
+        "options": {
+            "A": "scan()",
+            "B": "input()",
+            "C": "read()",
+            "D": "get()"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which operator checks whether two values are equal?",
+        "options": {
+            "A": "=",
+            "B": "!=",
+            "C": "==",
+            "D": ">="
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which keyword is used to make a decision in Python?",
+        "options": {
+            "A": "if",
+            "B": "for",
+            "C": "def",
+            "D": "import"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which built-in function returns the length of a sequence?",
+        "options": {
+            "A": "size()",
+            "B": "count()",
+            "C": "len()",
+            "D": "range()"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which of these is an immutable data type?",
+        "options": {
+            "A": "List",
+            "B": "Dictionary",
+            "C": "Set",
+            "D": "Tuple"
+        },
+        "answer": "D"
+    },
+    {
+        "question": "Which keyword is used to handle exceptions?",
+        "options": {
+            "A": "try",
+            "B": "check",
+            "C": "error",
+            "D": "catch"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the file extension for a Python source file?",
+        "options": {
+            "A": ".pt",
+            "B": ".py",
+            "C": ".python",
+            "D": ".p"
+        },
+        "answer": "B"
+    }
+]
